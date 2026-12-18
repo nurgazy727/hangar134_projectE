@@ -9,7 +9,7 @@
     padding: 0px 20px;
     position: absolute;
     top: 25px;
-    left: 40px;
+    left: 20px;
     z-index: +1;
 
 }
@@ -37,7 +37,7 @@
 
 @media(max-width: 600px) {
     .header{
-        width: 83%;
+        width: 92%;
     }
     .linkbox {
         display: none;
@@ -52,7 +52,7 @@
         gap: 10px;
     }
     .mobileImg {
-        width: 110px;
+        width: 90px;
     }
     .modal {
         position: fixed;
