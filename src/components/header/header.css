@@ -71,8 +71,9 @@
 
     .color {
         color: white;
+        text-decoration: none;
     }
-    
+
     .cancel {
         position: absolute;
         right: 3px;
