@@ -1,0 +1,76 @@
+.header {
+    width: 95%;
+    height: 89px;
+    background-color: white;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    z-index: +1;
+
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+}
+
+.linkbox {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+
+}
+
+.linkbox2 {
+    display: flex;
+    gap: 10px;
+}
+
+.mobile {
+    display: none;
+}
+
+@media(max-width: 600px) {
+    .header{
+        width: 83%;
+    }
+    .linkbox {
+        display: none;
+    }
+
+    .linkbox2 {
+        display: none;
+    }
+
+    .mobile {
+        display: flex;
+        gap: 10px;
+    }
+    .mobileImg {
+        width: 110px;
+    }
+    .modal {
+        position: fixed;
+        background-color: rgba(255, 255, 255, 0.579);
+        inset: 0;
+    }
+
+    .modal div {
+        margin-top: 90px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .cancel {
+        position: absolute;
+        right: 3px;
+        top: 3px;
+    }
+}
