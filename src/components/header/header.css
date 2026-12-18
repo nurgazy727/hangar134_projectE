@@ -58,7 +58,6 @@
         position: fixed;
         background-color: rgba(0, 0, 0, 0.568);
         inset: 0;
-        color: white;
     }
 
     .modal div {
@@ -68,6 +67,7 @@
         align-items: center;
         justify-content: center;
         gap: 10px;
+        color: white;
     }
 
     .cancel {
