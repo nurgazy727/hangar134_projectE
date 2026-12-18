@@ -56,8 +56,9 @@
     }
     .modal {
         position: fixed;
-        background-color: rgba(255, 255, 255, 0.579);
+        background-color: rgba(0, 0, 0, 0.568);
         inset: 0;
+        color: white;
     }
 
     .modal div {
@@ -65,6 +66,7 @@
         display: flex;
         flex-direction: column;
         align-items: center;
+        justify-content: center;
         gap: 10px;
     }
 
