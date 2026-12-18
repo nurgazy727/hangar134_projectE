@@ -37,11 +37,11 @@ function Header() {
                     modal && (
                         <div className='modal'>
                             <div>
-                                <NavLink className='link'>Главная</NavLink>
-                                <NavLink className='link'>Услуги</NavLink>
-                                <NavLink className='link'>Объекты</NavLink>
-                                <NavLink className='link'>О нас</NavLink>
-                                <NavLink className='link'>Контакты</NavLink>
+                                <NavLink className='link color'>Главная</NavLink>
+                                <NavLink className='link color'>Услуги</NavLink>
+                                <NavLink className='link color'>Объекты</NavLink>
+                                <NavLink className='link color'>О нас</NavLink>
+                                <NavLink className='link color'>Контакты</NavLink>
                             </div>
                             <div>
                                 <NavLink className='link'><img src={telegram} alt="" /></NavLink>

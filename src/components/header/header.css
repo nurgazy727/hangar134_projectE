@@ -67,9 +67,12 @@
         align-items: center;
         justify-content: center;
         gap: 10px;
-        color: white;
     }
 
+    .color {
+        color: white;
+    }
+    
     .cancel {
         position: absolute;
         right: 3px;
